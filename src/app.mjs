@@ -36,6 +36,6 @@ function render(){
     item.append(price,note);return item;
   }));
 }
-$('method details p').append(' Calculation year: '+COVERAGE.year+'.');
+document.querySelector('#method details p')?.append(' Calculation year: '+COVERAGE.year+'.');
 for(const id of ['base','price','target'])$(id).addEventListener('input',render);
 render();
