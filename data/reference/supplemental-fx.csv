@@ -1,0 +1,4 @@
+storefront_key,currency,year,local_per_usd,definition,source
+TWN,TWD,2025,31.166,Annual average interbank market rate,https://www.cbc.gov.tw/en/cp-480-1879-66035-2.html
+TZA,TZS,2025,2537.6,Annual average provisional Table A1,https://www.bot.go.tz/Publications/Regular/Monthly%20Economic%20Review/en/2026111815312068.pdf#page=18
+VNM,VND,2025,24976.91,Annual average central exchange rate footnote 6,https://www.nso.gov.vn/en/data-and-statistics/2026/01/socio-economic-situation-in-the-fourth-quarter-and-2025/

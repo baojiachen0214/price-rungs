@@ -1,0 +1,176 @@
+storefront_key,territory,currency_reference,apple_raw_code,source_line
+AFG,Afghanistan,USD,AFG,410
+AGO,Angola,USD,AGO,413
+AIA,Anguilla,USD,AIA,414
+ALB,Albania,USD,ALB,411
+ARE,United Arab Emirates,AED,ARE,574
+ARG,Argentina,USD,ARG,416
+ARM,Armenia,USD,ARM,417
+ATG,Antigua and Barbuda,USD,ATG,415
+AUS,Australia,AUD,AUS,418
+AUT,Austria,EUR,AUT,419
+AZE,Azerbaijan,USD,AZE,420
+BEL,Belgium,EUR,BEL,425
+BEN,Benin,USD,BEN,427
+BFA,Burkina Faso,USD,BFA,437
+BGR,Bulgaria,EUR,BGR,436
+BHR,Bahrain,USD,BHR,422
+BHS,Bahamas,USD,BHS,421
+BIH,Bosnia and Herzegovina,EUR,BIH,431
+BLR,Belarus,USD,BLR,424
+BLZ,Belize,USD,BLZ,426
+BMU,Bermuda,USD,BMU,428
+BOL,Bolivia,USD,BOL,430
+BRA,Brazil,BRL,BRA,433
+BRB,Barbados,USD,BRB,423
+BRN,Brunei,USD,BRN,435
+BTN,Bhutan,USD,BTN,429
+BWA,Botswana,USD,BWA,432
+CAN,Canada,CAD,CAN,440
+CHE,Switzerland,CHF,CHE,561
+CHL,Chile,CLP,CHL,444
+CHN,China mainland,CNY,CHN,445
+CIV,Côte d'Ivoire,USD,CIV,450
+CMR,Cameroon,USD,CMR,439
+COD,"Congo, Democratic Republic of the",USD,COD,447
+COG,"Congo, Republic of the",USD,COG,448
+COL,Colombia,COP,COL,446
+CPV,Cape Verde,USD,CPV,441
+CRI,Costa Rica,USD,CRI,449
+CYM,Cayman Islands,USD,CYM,442
+CYP,Cyprus,EUR,CYP,452
+CZE,Czechia,CZK,CZE,453
+DEU,Germany,EUR,DEU,467
+DMA,Dominica,USD,DMA,455
+DNK,Denmark,DKK,DNK,454
+DOM,Dominican Republic,USD,DOM,456
+DZA,Algeria,USD,DZA,412
+ECU,Ecuador,USD,ECU,457
+EGY,Egypt,EGP,EGY,458
+ESP,Spain,EUR,ESP,553
+EST,Estonia,EUR,EST,460
+FIN,Finland,EUR,FIN,462
+FJI,Fiji,USD,FJI,461
+FRA,France,EUR,FRA,463
+FSM,Micronesia,USD,FSM,509
+GAB,Gabon,USD,GAB,464
+GBR,United Kingdom,GBP,GBR,575
+GEO,Georgia,USD,GEO,466
+GHA,Ghana,USD,GHA,468
+GMB,The Gambia,USD,GM,465
+GNB,Guinea-Bissau,USD,GNB,472
+GRC,Greece,EUR,GRC,469
+GRD,Grenada,USD,GRD,470
+GTM,Guatemala,USD,GTM,471
+GUY,Guyana,USD,GUY,473
+HKG,Hong Kong,HKD,HKG,475
+HND,Honduras,USD,HND,474
+HRV,Croatia,EUR,HRV,451
+HUN,Hungary,HUF,HUN,476
+IDN,Indonesia,IDR,IDN,479
+IND,India,INR,IND,478
+IRL,Ireland,EUR,IRL,481
+IRQ,Iraq,USD,IRQ,480
+ISL,Iceland,EUR,ISL,477
+ISR,Israel,ILS,ISR,482
+ITA,Italy,EUR,ITA,483
+JAM,Jamaica,USD,JAM,484
+JOR,Jordan,USD,JOR,486
+JPN,Japan,JPY,JPN,485
+KAZ,Kazakhstan,KZT,KAZ,487
+KEN,Kenya,USD,KEN,488
+KGZ,Kyrgyzstan,USD,KGZ,491
+KHM,Cambodia,USD,KHM,438
+KNA,St. Kitts and Nevis,USD,KNA,555
+KOR,South Korea,KRW,KOR,538
+KWT,Kuwait,USD,KWT,490
+LAO,Laos,USD,LAO,492
+LBN,Lebanon,USD,LBN,494
+LBR,Liberia,USD,LBR,495
+LBY,Libya,USD,LBY,496
+LCA,St. Lucia,USD,LCA,556
+LKA,Sri Lanka,USD,LKA,554
+LTU,Lithuania,EUR,LTU,497
+LUX,Luxembourg,EUR,LUX,498
+LVA,Latvia,EUR,LVA,493
+MAC,Macao,USD,MAC,499
+MAR,Morocco,USD,MAR,514
+MDA,Moldova,USD,MDA,510
+MDG,Madagascar,USD,MDG,500
+MDV,Maldives,USD,MDV,503
+MEX,Mexico,MXN,MEX,508
+MKD,North Macedonia,USD,MKD,525
+MLI,Mali,USD,MLI,504
+MLT,Malta,EUR,MLT,505
+MMR,Myanmar,USD,MMR,516
+MNE,Montenegro,EUR,MNE,512
+MNG,Mongolia,USD,MNG,511
+MOZ,Mozambique,USD,MOZ,515
+MRT,Mauritania,USD,MRT,506
+MSR,Montserrat,USD,MSR,513
+MUS,Mauritius,USD,MUS,507
+MWI,Malawi,USD,MWI,501
+MYS,Malaysia,MYR,MYS,502
+NAM,Namibia,USD,NAM,517
+NER,Niger,USD,NER,523
+NGA,Nigeria,NGN,NGA,524
+NIC,Nicaragua,USD,NIC,522
+NLD,Netherlands,EUR,NLD,520
+NOR,Norway,NOK,NOR,526
+NPL,Nepal,USD,NPL,519
+NRU,Naoero,USD,NRU,518
+NZL,New Zealand,NZD,NZL,521
+OMN,Oman,USD,OMN,527
+PAK,Pakistan,PKR,PAK,528
+PAN,Panama,USD,PAN,530
+PER,Peru,PEN,PER,533
+PHL,Philippines,PHP,PHL,534
+PLW,Palau,USD,PLW,529
+PNG,Papua New Guinea,USD,ONG,531
+POL,Poland,PLN,POL,535
+PRT,Portugal,EUR,PRT,536
+PRY,Paraguay,USD,PRY,532
+QAT,Qatar,QAR,QAT,537
+ROU,Romania,RON,ROU,539
+RUS,Russia,RUB,RUS,540
+RWA,Rwanda,USD,RWA,541
+SAU,Saudi Arabia,SAR,SAU,543
+SEN,Senegal,USD,SEN,544
+SGP,Singapore,SGD,SGP,548
+SLB,Solomon Islands,USD,SLB,551
+SLE,Sierra Leone,USD,SLE,547
+SLV,El Salvador,USD,SLV,459
+SRB,Serbia,EUR,SRB,545
+STP,São Tomé and Príncipe,USD,STP,542
+SUR,Suriname,USD,SUR,558
+SVK,Slovakia,EUR,SVK,549
+SVN,Slovenia,EUR,SVN,550
+SWE,Sweden,SEK,SWE,560
+SWZ,Eswatini,USD,SWZ,559
+SYC,Seychelles,USD,SYC,546
+TCA,Turks and Caicos,USD,TCA,570
+TCD,Chad,USD,TCD,443
+THA,Thailand,THB,THA,565
+TJK,Tajikistan,USD,TJK,563
+TKM,Turkmenistan,USD,TKM,569
+TON,Tonga,USD,TON,566
+TTO,Trinidad and Tobago,USD,TTO,567
+TUN,Tunisia,USD,TUN,568
+TUR,Türkiye,TRY,TUR,571
+TWN,Taiwan,TWD,TWN,562
+TZA,Tanzania,TZS,TZA,564
+UGA,Uganda,USD,UGA,572
+UKR,Ukraine,USD,UKR,573
+URY,Uruguay,USD,URY,577
+USA,United States,USD,USA,576
+UZB,Uzbekistan,USD,UZB,578
+VCT,St. Vincent and the Grenadines,USD,VCT,557
+VEN,Venezuela,USD,VEN,580
+VGB,British Virgin Islands,USD,VGB,434
+VNM,Vietnam,VND,VNM,581
+VUT,Vanuatu,USD,VUT,579
+XKX,Kosovo,EUR,XKS,489
+YEM,Yemen,USD,YEM,582
+ZAF,South Africa,ZAR,ZAF,552
+ZMB,Zambia,USD,ZMB,583
+ZWE,Zimbabwe,USD,ZWE,584
