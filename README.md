@@ -32,3 +32,7 @@ PriceRungs does not estimate demand, expected revenue, taxes or store commission
 - `src/model.mjs` — pure calculations and price-endings policy
 - `src/app.mjs` — browser controls and accessible output
 - `test/` — automated model checks
+
+## Reproduce the data, not just the UI
+
+Run `python3 scripts/build_data.py --check` and `node --test` from a fresh checkout. The frozen raw World Bank responses, source URLs, checksums, coverage audit and deterministic rebuild are included. See the [reproduction guide](docs/REPRODUCIBILITY.md) and [price adjustment strategy](docs/PRICE-STRATEGY.md).

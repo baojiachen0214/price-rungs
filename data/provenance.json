@@ -1,0 +1,34 @@
+{
+  "provider": "World Bank World Development Indicators",
+  "license": "CC-BY-4.0",
+  "archive_note": "Frozen API response objects preserved by the original acquisition script as JSON, then gzip compressed; not claimed to be wire-identical to the original HTTP response.",
+  "sources": {
+    "fx": {
+      "path": "data/raw/wdi-fx.json.gz",
+      "source_url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?date=2024:2025&format=json&per_page=1000",
+      "indicator": "PA.NUS.FCRF",
+      "rows": 532,
+      "source_lastupdated": "2026-11-11",
+      "sha256_decompressed": "c10cc710bd0c9bc47ca38212f516719c070700be1b856817ccedd5cdc2ce2b7e",
+      "sha256_archive": "eb2032772633f406d7dfdc207679086d90b599919c2273d6dc8ca325768a4266"
+    },
+    "ppp": {
+      "path": "data/raw/wdi-ppp.json.gz",
+      "source_url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?date=2024:2025&format=json&per_page=1000",
+      "indicator": "PA.NUS.PRVT.PP",
+      "rows": 532,
+      "source_lastupdated": "2026-11-11",
+      "sha256_decompressed": "9d12a434dc2618f3469a2f61c665c47ba71bf36e1eb591956ef47c88d536b826",
+      "sha256_archive": "3c15657ad8f9f05e6f6f1aa0fbe6d66ef48a5d1ab9bfb7421f4de320553db28f"
+    },
+    "geography": {
+      "path": "data/raw/wdi-geography.json.gz",
+      "source_url": "https://api.worldbank.org/v2/country/?format=json&per_page=400",
+      "indicator": null,
+      "rows": 296,
+      "source_lastupdated": null,
+      "sha256_decompressed": "6de70e3e7ecb3496d0d3925b3cb6e28951a04eb6fcedfd3b9f87249357a9aa5a",
+      "sha256_archive": "7fec86cb4ef24a95c20d91a0efa5b0e3a6c4930dc4891ace5a92bd743f48f404"
+    }
+  }
+}

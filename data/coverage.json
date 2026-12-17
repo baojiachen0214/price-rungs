@@ -1,0 +1,17 @@
+{
+  "year": 2025,
+  "non_aggregate_economies": 217,
+  "fx": 194,
+  "ppp": 168,
+  "both": 157,
+  "published_markets": [
+    "USA",
+    "GBR",
+    "CAN",
+    "DEU",
+    "AUS",
+    "CHN",
+    "JPN",
+    "KOR"
+  ]
+}
