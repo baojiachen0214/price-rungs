@@ -11,10 +11,11 @@
 </head>
 <body>
 <div class="shell">
-<header><a class="brand" href="./"><img src="./assets/mark.svg" width="29" height="29" alt="">PriceRungs</a><a class="nav" href="#method">Methodology <span aria-hidden="true">↗</span></a></header>
+<header><a class="brand" href="./"><img src="./assets/mark.svg" width="29" height="29" alt="">PriceRungs</a><nav aria-label="Primary"><a class="nav" href="#explore">Explore</a><a class="nav" href="#research">Research</a><a class="nav" href="#method">Method</a></nav></header>
 <main>
-<section class="hero" aria-labelledby="heading"><p class="eyebrow"><span></span> THE GLOBAL PRICING TOOL</p><h1 id="heading">Find the right<br><em>price neighborhood.</em></h1><p class="intro">Start with one price. See what it looks like in another market, and compare the nearby prices worth considering.</p></section>
-<section class="tool" aria-label="Local price explorer">
+<section class="hero" aria-labelledby="heading"><div class="hero-copy"><p class="eyebrow"><span></span> PRICERUNGS / SOFTWARE PRICING</p><h1 id="heading">Find the right<br><em>price neighborhood.</em></h1><p class="intro">A $9.99 app doesn’t need the same price everywhere. PriceRungs compares what your price converts to, what it buys locally, and which nearby prices are worth testing.</p><a class="cta" href="#explore">Explore a price <span aria-hidden="true">↓</span></a></div>
+<div class="hero-mark" aria-hidden="true"><p>PRICERUNGS <span>01 / 03</span></p><img src="./assets/mark.svg" width="156" height="156" alt=""><div><b>From reference to range.</b><small>One starting price. Several sensible choices.</small></div></div></section>
+<section id="explore" class="tool" aria-label="Local price explorer">
 <div class="controls"><div><label for="base">Base market</label><select id="base"></select></div><div><label for="price">Base price</label><div class="price-input"><span id="base-currency" aria-hidden="true">USD</span><input id="price" inputmode="decimal" value="9.99" autocomplete="off"></div></div><span class="arrow" aria-hidden="true">→</span><div><label for="target">Compare with</label><select id="target"></select></div></div>
 <div id="validation" role="status" hidden></div>
 <div id="result" aria-live="polite" aria-atomic="true">
@@ -22,9 +23,27 @@
 <div class="options"><div class="options-head"><h2>Nearby price points</h2><small>Illustrative · not store tiers</small></div><ul id="points"></ul></div>
 </div>
 </section>
-<details id="method"><summary>How these numbers are calculated</summary><p>We calculate two independent references from the same historical snapshot: household purchasing power and annual average exchange rates. Neither estimates willingness to pay. Nearby points use a small, editable set of illustrative endings in the source code. They are not verified App Store prices or evidence of a sales lift.</p><p>Source: World Bank WDI, <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP">household PPP</a> and <a href="https://data.worldbank.org/indicator/PA.NUS.FCRF">official exchange rates</a>. <a href="https://developer.apple.com/help/app-store-connect/manage-app-pricing/set-a-price/">Verify actual storefront points before setting a price.</a></p></details>
+<section class="editorial" id="research" aria-labelledby="research-title">
+<p class="eyebrow">01 / THE RESEARCH</p>
+<h2 id="research-title">What went into it</h2>
+<p class="lede">We built the research in layers. A currency conversion, a software listing and an observed purchase answer different questions. Keeping them separate is what makes the comparisons useful.</p>
+<div class="proof-grid">
+<article><p class="eyebrow">MARKET REFERENCES</p><strong>217 <small>economies</small></strong><p>Aligned the World Bank’s 2025 economy records. Exchange-rate data cover 194 economies and household PPP covers 168; this release uses a clean eight-market subset with both.</p></article>
+<article><p class="eyebrow">APP STORE CHECKS</p><strong>14 <small>storefronts</small></strong><p>Cross-checked currency labels on 56 dated listings. Storefront listings are evidence of posted prices, not sales. These checks are research, not a live catalog in this demo.</p></article>
+<article><p class="eyebrow">PURCHASE EVIDENCE</p><strong>Price <small>+ quantity</small></strong><p>Checked where household data report comparable prices and quantities for the same category and period. Those series are kept separate and do not predict app demand.</p></article>
+</div></section>
+<section class="editorial" id="method" aria-labelledby="method-title">
+<p class="eyebrow">02 / THE ALGORITHM</p><h2 id="method-title">Two references. Three candidates.</h2>
+<p class="lede">Convert first, then compare prices people can read at a glance. We never blend the reference prices into a single score or give .99 an automatic bonus.</p>
+<ol class="steps">
+<li><span>01</span><div><h3>Convert at the annual exchange rate</h3><p>Base price × target FX ÷ base FX. Both figures are local currency per US dollar in the same year.</p></div></li>
+<li><span>02</span><div><h3>Compare household purchasing power</h3><p>Base price × target household PPP ÷ base household PPP. This is a broad cost-of-living reference, not an estimate of willingness to pay for software.</p></div></li>
+<li><span>03</span><div><h3>Show three nearby price points</h3><p>Generate local examples with round and familiar endings, rank by absolute distance from the purchasing-power reference, then display the closest three in price order. They are examples, not verified platform tiers.</p></div></li>
+</ol>
+<details><summary>Sources and limits</summary><p>World Bank WDI: <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP">household PPP</a> and <a href="https://data.worldbank.org/indicator/PA.NUS.FCRF">official exchange rates</a>. Data are historical and contain no live transaction prices. <a href="https://developer.apple.com/help/app-store-connect/manage-app-pricing/set-a-price/">Verify actual storefront points before setting a price.</a></p></details>
+</section>
 <noscript><p>Enable JavaScript to use the price explorer.</p></noscript>
 </main>
-<footer><span>PriceRungs</span><span>Open source · Research preview</span></footer>
+<footer><a class="brand" href="./"><img src="./assets/mark.svg" width="22" height="22" alt="">PriceRungs</a><a href="https://github.com/baojiachen0214/price-rungs">Source on GitHub ↗</a></footer>
 </div>
 </body></html>

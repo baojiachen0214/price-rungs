@@ -36,6 +36,6 @@ function render(){
     return item;
   }));
 }
-$('method').querySelector('p').append(' Snapshot year: '+YEAR+'.');
+$('method details p').append(' Snapshot year: '+YEAR+'.');
 for(const id of ['base','price','target'])$(id).addEventListener('input',render);
 render();
