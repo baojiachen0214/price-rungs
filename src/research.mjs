@@ -1,5 +1,5 @@
 import { STORES, COVERAGE } from '../data/storefronts.mjs';
-import { REGISTER } from '../data/research-register.mjs';
+import { REGISTER } from '../data/research-register.mjs?v=20261217-latam';
 const $=id=>document.getElementById(id);
 const sum=Object.values(COVERAGE.input_rows).reduce((a,b)=>a+b,0);
 $('total-stores').textContent=COVERAGE.storefronts;
@@ -12,11 +12,13 @@ function showSources(){
  const q=$('filter').value.toLowerCase().trim(), lane=$('lane').value;
  const filtered=REGISTER.filter(row=>(!lane||row[0]===lane)&&row.join(' ').toLowerCase().includes(q));
  $('count').textContent=filtered.length+' source entries';
- $('sources').replaceChildren(...filtered.map(([group,name,date,raw,count,scope,url])=>{
+ $('sources').replaceChildren(...filtered.map(([group,name,date,raw,count,scope,url,extraUrl,extraLabel])=>{
    const row=document.createElement('tr'), cell=td('');
    const tag=document.createElement('small'), link=document.createElement('a');
    tag.textContent=group;link.href=url;link.textContent=name;
-   cell.append(tag,link);row.append(cell,td(date),td(raw),td(count),td(scope));return row;
+   cell.append(tag,link);
+    if(extraUrl){const extra=document.createElement('a');extra.href=extraUrl;extra.textContent=extraLabel;cell.append(document.createElement('br'),extra);}
+    row.append(cell,td(date),td(raw),td(count),td(scope));return row;
  }));
 }
 const sorted=Object.entries(STORES).sort((a,b)=>a[1][0].localeCompare(b[1][0],'en'));

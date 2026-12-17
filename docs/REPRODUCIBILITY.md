@@ -6,11 +6,12 @@ From a fresh checkout, with Python 3.9+ and Node.js 20+:
 
 ```sh
 python3 scripts/build_data.py --check
+python3 scripts/build_storefronts.py --check
 node --test
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080/. The build check regenerates the exact expected output in memory, verifies the input hashes and fails if either generated file differs. Run the same command without `--check` to write the outputs. No network access is required by the build or tests.
+Open http://localhost:8080/. The two build checks verify the original fixture and the current 175-storefront release against frozen inputs. They fail if a generated output differs. Run either command without `--check` to write the outputs. No network access is required by the build or tests.
 
 ### Known example
 
